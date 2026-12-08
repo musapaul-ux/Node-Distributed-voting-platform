@@ -1,0 +1,30 @@
+{
+  "name": "dcevs-backend",
+  "version": "1.0.0",
+  "description": "Distributed Campus E-Voting System - backend (Node.js / Express / MongoDB)",
+  "main": "src/server.js",
+  "private": true,
+  "engines": { "node": ">=18.18" },
+  "scripts": {
+    "start:a": "node nodes/nodeA.js",
+    "start:b": "node nodes/nodeB.js",
+    "start:c": "node nodes/nodeC.js",
+    "supervisor": "node supervisor/index.js",
+    "init:db": "node scripts/init-db.js",
+    "seed:admin": "node scripts/seed-admin.js",
+    "seed:dev": "node scripts/seed-dev.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "express-rate-limit": "^7.4.0",
+    "helmet": "^7.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.5.1",
+    "pino": "^9.3.2",
+    "zod": "^3.23.8"
+  }
+}
